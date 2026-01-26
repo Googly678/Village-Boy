@@ -1,0 +1,7 @@
+{
+  "name": "乡镇电商退货宝2",
+  "description": "专为农村中小电商设计的集中式退货管理ERP，聚合多平台数据，追踪退货状态，监控异常订单。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
